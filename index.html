@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tress House — Bundles, Wigs & Hair Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">TRESS <em>HOUSE</em></div>
+    <div class="header-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="searchInput" type="text" placeholder="Search bundles, wigs, oils…" aria-label="Search products">
+    </div>
+    <nav class="header-nav">
+      <a href="#shop">Shop</a>
+      <a href="#shop">Wigs</a>
+      <a href="#shop">Care</a>
+    </nav>
+    <button class="cart-btn" id="cartOpenBtn" aria-haspopup="dialog">
+      Bag <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <span class="hero-eyebrow">Bundles · Wigs · Hair Care</span>
+    <h1>Every texture<br>has a <i>home</i> here.</h1>
+    <p>Raw and virgin bundles, HD lace units, and the oils and gels that keep them looking freshly installed. Pick a texture to start, or search for exactly what you came for.</p>
+    <a href="#shop" class="hero-cta">Shop the collection →</a>
+  </div>
+  <div class="swatch-ring">
+    <span class="swatch-ring-label">Shop by texture</span>
+    <div class="swatch-row" id="swatchRow"></div>
+  </div>
+</section>
+
+<div class="toolbar">
+  <span class="result-count" id="resultCount"></span>
+  <div class="sort-wrap">
+    <label for="sortSelect">Sort by</label>
+    <select id="sortSelect">
+      <option value="featured">Featured</option>
+      <option value="price-asc">Price: Low to High</option>
+      <option value="price-desc">Price: High to Low</option>
+      <option value="name-asc">Name: A–Z</option>
+    </select>
+  </div>
+</div>
+
+<main class="shop" id="shop">
+  <div class="grid" id="productGrid"></div>
+</main>
+
+<footer>
+  Tress House — a demo storefront built to showcase cart, search &amp; sort. No real payments are processed.
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" role="dialog" aria-label="Shopping bag">
+  <div class="drawer-head">
+    <h3>Your Bag</h3>
+    <button class="drawer-close" id="drawerCloseBtn" aria-label="Close bag">×</button>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot">
+    <div class="total-row">
+      <span class="label">Total</span>
+      <span class="amount" id="cartTotal">₦0</span>
+    </div>
+    <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
